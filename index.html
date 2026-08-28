@@ -149,46 +149,41 @@
         </div>
       </section>
 
-      <!-- Forms & Resources Section -->
-<section class="forms-section" id="forms">
-  <h2 class="forms-heading">Forms & Resources</h2>
+      <!-- Registration Form Section -->
+<section class="form-container-section">
+  <div class="form-wrapper">
+    <h2 class="form-heading">Event Registration</h2>
+    <p class="form-subheading">Fill out the details below to register your school for HAYWIRE 10.0</p>
 
-  <div class="forms-grid">
-    <!-- Card 1 -->
-    <div class="form-card">
-      <div class="form-icon"></div>
-      <h3 class="form-title">Participant Registration</h3>
-      <p class="form-desc">Register your school/team for the event.</p>
-      <a href="#" class="form-btn">Register Now</a>
-    </div>
+    <form class="registration-form">
+      <!-- School Name Input -->
+      <div class="input-group">
+        <label for="school-name">School Name</label>
+        <input type="text" id="school-name" name="school_name" placeholder="Enter your school name" required>
+      </div>
 
-    <!-- Card 2 -->
-    <div class="form-card">
-      <div class="form-icon"></div>
-      <h3 class="form-title">Event Registration</h3>
-      <p class="form-desc">Choose the competition you want to participate in.</p>
-      <a href="#" class="form-btn">Select Event</a>
-    </div>
+      <!-- Email Input -->
+      <div class="input-group">
+        <label for="school-email">School / Representative Email</label>
+        <input type="email" id="school-email" name="school_email" placeholder="example@school.com" required>
+      </div>
 
-    <!-- Card 3 -->
-    <div class="form-card">
-      <div class="form-icon"></div>
-      <h3 class="form-title">Rules & Guidelines</h3>
-      <p class="form-desc">Download competition rules and regulations.</p>
-      <a href="#" class="form-btn btn-outline">Download PDF</a>
-    </div>
+      <!-- Event Dropdown Select -->
+      <div class="input-group">
+        <label for="event-select">Select Event</label>
+        <select id="event-select" name="event_name" required>
+          <option value="" disabled selected>-- Select an Event --</option>
+          <option value="robo-soccer">Robo Soccer</option>
+          <option value="programming">App-A-Thon</option>
+          <option value="gaming">Tycoon Gladiators</option>
+          <option value="web-design">ScratchIt</option>
+      </div>
 
-    <!-- Card 4 -->
-    <div class="form-card">
-      <div class="form-icon"></div>
-      <h3 class="form-title">Event Brochure</h3>
-      <p class="form-desc">View/download the official HAYWIRE information.</p>
-      <a href="#" class="form-btn btn-outline">View Brochure</a>
-    </div>
-
-    
+      <!-- Form Actions (Send & Clear) -->
+      <div class="form-actions">
+        <button type="submit" class="btn btn-send">Send Application</button>
+        <button type="reset" class="btn btn-clear">Clear Form</button>
+      </div>
+    </form>
   </div>
 </section>
-    </main>
-  </body>
-</html>

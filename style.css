@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -7,7 +7,7 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   background-color: #0b0b0b;
   color: #ffffff;
 }
@@ -128,8 +128,6 @@ body {
   color: #ff5500;
 }
 
-
-
 /* Events Section Container */
 .events-section {
   width: 100%;
@@ -143,7 +141,6 @@ body {
   font-size: 6vmin;
   font-weight: 700;
   margin-bottom: 30px;
-  
 }
 
 .events-grid {
@@ -201,7 +198,6 @@ body {
   line-height: 1.5;
   color: #000000;
   font-weight: 600;
-  
 }
 
 /* Mobile Responsive adjustment */
@@ -209,7 +205,7 @@ body {
   .event-card-body {
     flex-direction: column;
   }
-  
+
   .event-img-wrapper {
     max-width: 100%;
   }
@@ -229,7 +225,6 @@ body {
     flex-direction: column;
   }
 }
-
 
 /* Forms & Resources Section */
 .forms-section {
@@ -253,68 +248,128 @@ body {
   gap: 25px;
 }
 
-/* Card Styling: Black background with subtle border + Orange Hover Glow */
-.form-card {
-  background: #141414;
-  border: 1px solid rgba(255, 85, 0, 0.2);
-  border-radius: 20px;
-  padding: 30px 25px;
+/* Registration Form Outer Section */
+.form-container-section {
+  width: 100%;
+  padding: 80px 5%;
+  background-color: #0b0b0b;
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  justify-content: center;
 }
 
-.form-card:hover {
-  transform: translateY(-5px);
-  border-color: #ff5500;
-  box-shadow: 0 10px 25px rgba(255, 85, 0, 0.2);
+/* Card Container */
+.form-wrapper {
+  width: 100%;
+  max-width: 650px;
+  background-color: #121212;
+  border: 1px solid rgba(255, 85, 0, 0.3);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
 }
 
-.form-icon {
-  font-size: 2.5rem;
-  margin-bottom: 15px;
+.form-heading {
+  font-size: 2.2rem;
+  color: #ff5500;
+  margin-bottom: 8px;
+  text-align: center;
 }
 
-.form-title {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #ffffff;
-  margin-bottom: 10px;
-}
-
-.form-desc {
+.form-subheading {
   font-size: 1rem;
   color: #a0a0a0;
-  line-height: 1.5;
-  margin-bottom: 25px;
+  text-align: center;
+  margin-bottom: 30px;
 }
 
-/* Action Buttons */
-.form-btn {
-  display: inline-block;
-  text-align: center;
-  padding: 12px 20px;
+/* Form Groups & Inputs */
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 14px 16px;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Dropdown Arrow & Option Colors */
+.input-group select option {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Input Focus States */
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #ff5500;
+  box-shadow: 0 0 8px rgba(255, 85, 0, 0.4);
+}
+
+/* Form Action Buttons */
+.form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-send {
   background-color: #ff5500;
   color: #ffffff;
-  text-decoration: none;
-  font-weight: 600;
-  border-radius: 12px;
-  transition: background-color 0.3s ease;
 }
 
-.form-btn:hover {
+.btn-send:hover {
   background-color: #e04b00;
 }
 
-/* Secondary Button Variant */
-.form-btn.btn-outline {
+.btn-clear {
   background-color: transparent;
-  border: 1px solid #ff5500;
-  color: #ff5500;
+  color: #a0a0a0;
+  border: 1px solid #333333;
 }
 
-.form-btn.btn-outline:hover {
-  background-color: #ff5500;
+.btn-clear:hover {
+  background-color: #222222;
   color: #ffffff;
+  border-color: #555555;
+}
+
+/* Mobile Stacked Buttons */
+@media (max-width: 480px) {
+  .form-actions {
+    flex-direction: column;
+  }
 }
